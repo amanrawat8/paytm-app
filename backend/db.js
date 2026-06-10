@@ -1,6 +1,6 @@
 const mongoose = require("mongoose");
 
-mongoose.connect("mongodb+srv://amanrawat535:ceEw4F8bGBYgJcxo@cluster0.xnrfzim.mongodb.net/paytm")
+mongoose.connect("")
 
 
 // User Schema
